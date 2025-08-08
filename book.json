@@ -1,0 +1,52 @@
+{
+  "title": "SolCognia Documentation",
+  "description": "The world's first decentralized AI aggregation platform powered by Solana blockchain",
+  "author": "SolCognia Team",
+  "language": "en",
+  "gitbook": "3.2.3",
+  "root": ".",
+  "structure": {
+    "readme": "README.md",
+    "summary": "SUMMARY.md"
+  },
+  "plugins": [
+    "theme-default",
+    "search",
+    "lunr",
+    "sharing",
+    "fontsettings",
+    "highlight",
+    "livereload",
+    "anchorjs",
+    "edit-link",
+    "github",
+    "copy-code-button"
+  ],
+  "pluginsConfig": {
+    "theme-default": {
+      "showLevel": true
+    },
+    "edit-link": {
+      "base": "https://github.com/solcognia/docs/edit/main",
+      "label": "Edit This Page"
+    },
+    "github": {
+      "url": "https://github.com/solcognia/solcognia"
+    },
+    "sharing": {
+      "facebook": false,
+      "twitter": true,
+      "google": false,
+      "weibo": false,
+      "instapaper": false,
+      "vk": false,
+      "all": ["twitter"]
+    }
+  },
+  "variables": {
+    "website": "https://solcognia.xyz",
+    "docs": "https://docs.solcognia.xyz",
+    "twitter": "https://x.com/SolCognia",
+    "api_base": "https://api.solcognia.xyz/v1"
+  }
+}
